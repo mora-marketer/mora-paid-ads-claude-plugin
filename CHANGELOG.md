@@ -2,6 +2,12 @@
 
 Repository: https://github.com/mora-marketer/mora-paid-ads-claude-plugin
 
+## 0.2.3 (2026-12-19)
+
+- daily-check reads Dawn's review first: `get_campaign_review` for the campaigns that spent most, quoting its
+  `comparison` lines as written, any `delivery_signals`, and a proposal waiting for approval, so Claude's morning
+  check and Mora's own screen agree. When no campaign has a review it runs the same steps as before.
+
 ## 0.2.2 (2026-12-18)
 
 - Who a campaign reached: the answer always says, in one line, that Google's ads are not broken down by who they

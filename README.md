@@ -60,7 +60,7 @@ Each skill is a workflow Claude follows with Mora's tools. Open one to read exac
 | [Paid performance overview](skills/paid-performance-overview/SKILL.md) | `/mora-paid-ads:paid-performance-overview` | Spend, results and ROAS per channel and currency against the period before; a weekly summary with one priority |
 | [Wasted search spend](skills/wasted-search-spend/SKILL.md) | `/mora-paid-ads:wasted-search-spend` | Google search terms that spent without converting, and negatives to review (search terms exist only on Google) |
 | [What changed](skills/what-changed/SKILL.md) | `/mora-paid-ads:what-changed` | Budget and on/off changes on Meta and Google, made in Mora or outside it (Mora does not watch LinkedIn for changes) |
-| [Daily check](skills/daily-check/SKILL.md) | `/mora-paid-ads:daily-check` | Yesterday against the 6 days before; safe to run as a scheduled task |
+| [Daily check](skills/daily-check/SKILL.md) | `/mora-paid-ads:daily-check` | Dawn's review and waiting changes, then yesterday against the 6 days before; safe to run as a scheduled task |
 | [Budget pacing](skills/budget-pacing/SKILL.md) | `/mora-paid-ads:budget-pacing` | Month-to-date spend against budget, and the month-end projection |
 | [Tracking check](skills/tracking-check/SKILL.md) | `/mora-paid-ads:tracking-check` | Pixel and tags on the site, and conversion setup in each account |
 | [Client portfolio](skills/client-portfolio/SKILL.md) | `/mora-paid-ads:client-portfolio` | One row per client workspace, with the ones that need attention |
